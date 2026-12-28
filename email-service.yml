@@ -24,6 +24,7 @@ spring:
       properties:
         "[spring.json.trusted.packages]": "com.example.emailservice.models.dto"
         "[spring.json.use.type.headers]": false
+        "[spring.json.value.default.type]": "com.example.emailservice.models.dto.request.OrderCreatedEvent"
 eureka:
   client:
     fetch-registry: true

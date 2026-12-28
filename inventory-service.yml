@@ -13,6 +13,7 @@ spring:
       properties:
         "[spring.json.trusted.packages]": "com.example.inventoryservice.models.dto"
         "[spring.json.use.type.headers]": false
+        "[spring.json.value.default.type]": "com.example.inventoryservice.models.dto.request.OrderCreatedEvent"
   data:
     redis:
       host: localhost
